@@ -1,0 +1,6 @@
+{
+  "name": "Aice Distribution Showcase",
+  "description": "Multi-role dashboard for Aice warehouse and freezer distribution management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
